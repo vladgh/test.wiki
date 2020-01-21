@@ -1,2 +1,2 @@
-* gigi
+* [Home](home)
 * gogu
